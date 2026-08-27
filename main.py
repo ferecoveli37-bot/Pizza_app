@@ -1,10 +1,10 @@
-import tkinter as tk
-from app import PizzaOrderApp
+# import tkinter as tk
+# from app import PizzaOrderApp
 
 
-def main():
-    root = tk.Tk()
-    PizzaOrderApp(root)
-    root.mainloop()
+# def main():
+#     root = tk.Tk()
+#     PizzaOrderApp(root)
+#     root.mainloop()
 
-main()
+# main()
